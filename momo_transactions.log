@@ -1,0 +1,27 @@
+2026-06-15 09:36:11,793 - ERROR - InvalidAmountError: Attempted to process -300.0 VND.
+2026-06-15 09:36:32,867 - INFO - IDeposit successful: 300.0 VND. Current Balance: 300.0
+2026-06-15 09:36:53,444 - INFO - IDeposit successful: 500.0 VND. Current Balance: 800.0
+2026-06-15 09:37:45,243 - ERROR - Lỗi nhập dữ liệu sai định dạng
+2026-06-15 09:37:50,499 - ERROR - InvalidAmountError: Attempted to process -1212.0 VND.
+2026-06-15 09:49:35,448 - ERROR - InvalidAmountError: Attempted to process -12.0 VND.
+2026-06-15 09:49:39,137 - INFO - IDeposit successful: 1000.0 VND. Current Balance: 1000.0
+2026-06-15 09:58:57,174 - INFO - IDeposit successful: 50000.0 VND. Current Balance: 150000.0
+2026-06-16 07:41:32 - INFO - Deposit successful: +10000 VND. Current Balance: 10000
+2026-06-16 07:45:21,727 - ERROR - InvalidAmountError: Attempted to process -1000 VND.
+2026-06-16 07:45:28,186 - INFO - Deposit successful: +100000 VND. Current Balance: 100000
+2026-06-16 07:45:33,165 - INFO - Deposit successful: +200000 VND. Current Balance: 300000
+2026-06-16 07:47:50,518 - INFO - Deposit successful: +10000 VND. Current Balance: 10000
+2026-06-16 07:47:53,527 - INFO - Deposit successful: +2000 VND. Current Balance: 12000
+2026-06-16 07:55:32,888 - INFO - Deposit successful: +10000 VND. Current Balance: 10000
+2026-06-16 07:55:37,504 - INFO - Deposit successful: +20000 VND. Current Balance: 30000
+2026-06-16 07:55:49,440 - INFO - Transfer successful: -20000 VND to 0123456789. Current Balance: 10000
+2026-06-16 08:04:58,827 - INFO - Deposit successful: +100000 VND. Current Balance: 100000
+2026-06-16 08:05:03,110 - INFO - Deposit successful: +200000 VND. Current Balance: 300000
+2026-06-16 08:07:16,188 - INFO - Deposit successful: +100000 VND. Current Balance: 100000
+2026-06-16 08:07:20,071 - INFO - Deposit successful: +200000 VND. Current Balance: 300000
+2026-06-16 08:23:51,946 - INFO - Deposit successful: +100000 VND. Current Balance: 100000
+2026-06-16 08:23:56,181 - INFO - Deposit successful: +200000 VND. Current Balance: 300000
+2026-06-16 08:24:59,556 - INFO - Deposit successful: +100000 VND. Current Balance: 100000
+2026-06-16 08:25:05,604 - INFO - Deposit successful: +150000 VND. Current Balance: 250000
+2026-06-16 08:26:22,314 - INFO - Deposit successful: +500000 VND. Current Balance: 500000
+2026-06-16 08:26:26,480 - INFO - Deposit successful: +700000 VND. Current Balance: 1200000
